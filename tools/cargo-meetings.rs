@@ -127,7 +127,7 @@ async fn new_meeting() {
         "commentPermission": "disabled",
         "writePermission": "owner",
         "readPermission": "signed_in",
-        "content": format!("---\nrobots: noindex, nofollow\ntags: meetings\n---\n\n# {title}\n\nhttps://meet.jit.si/CargoTeamMeeting\n\nOut:\nAttendees:\n\n## FCP Reminders\n\n## New RFCs\n\n"),
+        "content": format!("---\nrobots: noindex, nofollow\ntags: meetings\n---\n\n# {title}\n\nhttps://meet.rustnl.org/CargoTeamMeeting\n\nOut:\nAttendees:\n\n## FCP Reminders\n\n## New RFCs\n\n"),
         "description": title,
         "tags": ["meetings"],
         "title": title
