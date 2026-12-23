@@ -311,7 +311,7 @@ fn prep_changelog(
 
 fn format_pr_links(prs: &[(u32, String, String)]) -> String {
     prs.iter()
-        .map(|(number, url, description)| format!("- {description} \n  [#{number}]({url})\n"))
+        .map(|(number, url, description)| format!("- {description}\n  [#{number}]({url})\n"))
         .collect()
 }
 
